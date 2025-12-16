@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Product Card */
+.product-card {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Image */
+.product-image img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+}
+
+/* Details */
+.product-details {
+    padding: 12px;
+}
+
+.product-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* Price */
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f68b1e; /* Jumia orange */
+    margin-bottom: 4px;
+}
+
+/* Rating */
+.product-rating {
+    font-size: 13px;
+    color: #ffa500;
+    margin-bottom: 6px;
+}
+
+/* Description */
+.product-description {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.add-to-cart {
+    width: 100%;
+    background: #f68b1e;
+    border: none;
+    padding: 10px;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.add-to-cart:hover {
+    background: #e67e00;
+}
+.product-color{
+     font-size: 12px;
+    color: black;
+    margin-bottom: 10px;
+}
+.product-model{
+     font-size: 12px;
+    color: black;
+    margin-bottom: 10px;
+}
+.advertisement {
+    font-size: 12px;
+    color: #007BFF;
+    margin-top: 10px;
+    text-align: center;
+}
+.discount {
+    font-size:25px;
+    font-style: italic;
+    color: #FF0000;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+.dis {
+    width: 1300px;
+    height: 100px;
+    background-color: #f68b1e;
+    color: #887e75;
+}
